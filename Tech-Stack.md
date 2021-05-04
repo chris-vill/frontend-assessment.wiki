@@ -11,3 +11,6 @@
 * Font Awesome - for the icons
 * Classnames - for joining multiple classnames
 * HTML React Parser - for parsing strings into HTML elements
+
+## Why SASS?
+SASS offers a lot of features and in my opinion this is what CSS should become.
